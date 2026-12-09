@@ -1,0 +1,46 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+interface Props {
+  frontmatter: {
+    title: string;
+    date: string | Date;
+    description?: string;
+    authors?: string[];
+  };
+}
+
+const { frontmatter } = Astro.props;
+const formattedDate = new Date(frontmatter.date).toLocaleDateString('en-US', {
+  month: 'long',
+  day: 'numeric',
+  year: 'numeric',
+  timeZone: 'UTC',
+});
+---
+
+<BaseLayout
+  title={frontmatter.title}
+  description={frontmatter.description}
+  eyebrow="News"
+>
+  <article>
+    <p class="meta"><a href="/blog/">← All posts</a></p>
+    <h1>{frontmatter.title}</h1>
+    <p class="meta">
+      <time datetime={new Date(frontmatter.date).toISOString().slice(0, 10)}>
+        {formattedDate}
+      </time>
+      {frontmatter.authors?.length ? ` · ${frontmatter.authors.join(', ')}` : ''}
+    </p>
+    <div class="post-body">
+      <slot />
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .post-body {
+    margin-top: 1.5rem;
+  }
+</style>
