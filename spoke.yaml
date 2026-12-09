@@ -1,0 +1,5 @@
+id: unidpp
+name: UniDPP
+base: https://www.unidpp.org
+contentDir: src/pages/blog
+outDir: dist/news-data
