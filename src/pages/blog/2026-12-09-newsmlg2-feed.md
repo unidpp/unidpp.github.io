@@ -1,14 +1,15 @@
 ---
 layout: ../../layouts/BlogPostLayout.astro
-title: "UniDPP now publishes a NewsML-G2 news feed"
 date: 2026-12-09
-description: "The UniDPP site now includes a blog section and emits a static NewsML-G2 feed at /news-data/newsml.xml for the Ribose network hub."
 authors:
   - UniDPP
+
+title: "UniDPP: data products for the UN/TDED programme"
+description: "The UN Trade Data Elements Directory programme as data products — machine-readable, versioned, published."
 ---
 
-The UniDPP website now includes a `/blog/` section for project updates and announcements.
+UniDPP develops data products for the UN Trade Data Elements Directory (UN/TDED) programme: the reference data behind trade data element catalogs, published as machine-readable, versioned products.
 
-At build time, the site emits a static, machine-readable NewsML-G2 feed at `/news-data/newsml.xml` alongside per-article packages under `/news-data/articles/`.
+This site now publishes project news — releases, dataset changes, and programme notes — as dated posts and as a machine-readable feed.
 
-The Ribose network hub ingests this feed at build time so articles published here can be syndicated with attribution and canonical links pointing back to `www.unidpp.org`.
+The project is developed in the open; see the repository and this site for the published products.
