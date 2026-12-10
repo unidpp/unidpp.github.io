@@ -4,12 +4,20 @@ date: 2026-12-09
 authors:
   - UniDPP
 
-title: "UniDPP: data products for the UN/TDED programme"
-description: "The UN Trade Data Elements Directory programme as data products — machine-readable, versioned, published."
+
+title: "UniDPP: versioned data products for the UN/TDED programme"
+description: "UniDPP develops data products for the UN Trade Data Elements Directory (UN/TDED) programme — machine-readable and versioned."
 ---
 
-UniDPP develops data products for the UN Trade Data Elements Directory (UN/TDED) programme: the reference data behind trade data element catalogs, published as machine-readable, versioned products.
+The UN Trade Data Elements Directory (UN/TDED) is the reference behind trade
+data element catalogs, and it is commonly consumed as a document. UniDPP
+treats the directory as what it functionally is: reference data, which
+requires versioned releases, machine-readable products, and published change
+records.
 
-This site now publishes project news — releases, dataset changes, and programme notes — as dated posts and as a machine-readable feed.
+This site serves as the news source of the programme: releases,
+dataset changes, and notes are published as dated posts and as a
+machine-readable feed.
 
-The project is developed in the open; see the repository and this site for the published products.
+UniDPP is developed in the open, and the published
+products are available through the repository and this site.
