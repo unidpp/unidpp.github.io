@@ -101,5 +101,21 @@ describe("NewsML-G2 spoke emission", () => {
         `non-deterministic output in ${f}`,
       );
     }
+
+    // 6. Acceptance criteria for issue #9: no internal feed-stub post; headline & /blog show product launch content
+    assert.ok(!existsSync(join(POSTS_DIR, "2026-12-09-newsmlg2-feed.md")));
+    assert.ok(!existsSync(join("dist", "blog", "2026-12-09-newsmlg2-feed")));
+    assert.ok(!existsSync(join(articlesDir, "2026-12-09-newsmlg2-feed")));
+    assert.ok(!feedXml.includes("newsmlg2-feed"));
+
+    const headlineMatch = feedXml.match(/<headline>([^<]+)<\/headline>/);
+    assert.ok(headlineMatch, "expected a <headline> element in newsml.xml");
+    assert.ok(
+      !/newsml-?g2|joins|network-membership/i.test(headlineMatch[1]),
+      `feed headline must not be an internal network-membership post: ${headlineMatch[1]}`,
+    );
+    assert.ok(headlineMatch[1].includes("UniDPP"));
+    assert.ok(blogIndexHtml.includes(headlineMatch[1]));
+    assert.ok(!blogIndexHtml.includes("No posts yet."));
   });
 });
