@@ -37,10 +37,12 @@ const pageTitle = title === 'UniDPP' ? title : `${title} — UniDPP`;
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
-    <link
-      rel="canonical"
-      href={`https://www.unidpp.org${Astro.url.pathname.replace(/index\.html$/, '')}`}
-    />
+    {Astro.url.pathname !== '/404/' && Astro.url.pathname !== '/404.html' && (
+      <link
+        rel="canonical"
+        href={`https://www.unidpp.org${Astro.url.pathname.replace(/index\.html$/, '')}`}
+      />
+    )}
     <meta name="theme-color" content="#14335c" />
     <script is:inline>
       // Apply the stored theme before first paint to avoid a flash.
