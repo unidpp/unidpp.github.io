@@ -1,0 +1,50 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Privacy Policy"
+  description="Privacy policy for the UniDPP website (www.unidpp.org), an open source project of Ribose."
+  eyebrow="Legal"
+>
+  <h1>Privacy Policy</h1>
+  <p class="lede">
+    This site (<strong>www.unidpp.org</strong>) is a static documentation and
+    specification site for UniDPP, an open source project of
+    <a href="https://www.ribose.com">Ribose</a>.
+  </p>
+
+  <section aria-labelledby="collection-h">
+    <h2 id="collection-h">Information we collect</h2>
+    <p>
+      We do not run analytics trackers, advertising cookies, or third-party
+      telemetry on this site. Site search runs entirely in your browser using a
+      static index.
+    </p>
+    <p>
+      Your browser stores a single preference key (<code>unidpp-theme</code>)
+      in <code>localStorage</code> if you toggle between light and dark themes.
+      This value never leaves your device.
+    </p>
+  </section>
+
+  <section class="plate" aria-labelledby="hosting-h">
+    <h2 id="hosting-h">Hosting and server logs</h2>
+    <p>
+      This site is hosted on GitHub Pages. When you visit any page, GitHub may
+      record standard technical request logs (such as IP address, user agent,
+      and requested URL) for security and operational reliability in accordance
+      with the
+      <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.
+    </p>
+  </section>
+
+  <section class="plate" aria-labelledby="contact-h">
+    <h2 id="contact-h">Contact</h2>
+    <p>
+      If you have questions about this privacy policy or how UniDPP handles
+      communications sent to the project, please email
+      <a href="mailto:contact@unidpp.org">contact@unidpp.org</a>.
+    </p>
+  </section>
+</BaseLayout>
