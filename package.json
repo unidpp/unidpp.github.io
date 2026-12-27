@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "marked": "^18.4.1",
-    "newsmlg2": "^0.2.1",
+    "newsmlg2": "^0.3.1",
     "pagefind": "^1.5.2",
     "playwright": "^1.63.0"
   }
